@@ -2,9 +2,7 @@
 
 ## Where to write
 
-- `skills/gtm-outreach/SKILL.md`: how we write messages
-- `skills/gtm-wildcards/tactics/`: one file per play
-- `skills/gtm-campaign/SKILL.md`: how we combine them
+Everything goes in `skills/gtm-strategy/SKILL.md`.
 
 ## Install
 
