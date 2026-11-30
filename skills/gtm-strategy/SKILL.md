@@ -10,6 +10,7 @@ description: Our go-to-market strategy. Use for any outreach or GTM work.
 - Changing and A/B testing. Different deliveries will yield different results. You should always experiment to see what resonates most with the audience, and constantly improve based on data and good hypotheses.
 - Follow-ups are very important. So is keeping track of who's been reached out to, etc.
 - Clearly define who to reach out to. Mostly, I want to reach out to the top guys (CEOs and co-founders), unless the organization is too big.
+- Be proactive, setting up crons to scroll on X, LinkedIn, etc.
 
 ## Wild ones
 
