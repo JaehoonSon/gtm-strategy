@@ -1,0 +1,10 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "gtm-strategy",
+  "description": "The team's go-to-market playbook as skills: outreach writing, wild-card plays (cake drops, letters, mailers and more), multi-touch campaigns, business profiles, and a way to capture new lessons.",
+  "author": {
+    "name": "JaehoonSon"
+  },
+  "repository": "https://github.com/JaehoonSon/gtm-strategy",
+  "keywords": ["gtm", "go-to-market", "outreach", "sales", "marketing", "abm"]
+}
