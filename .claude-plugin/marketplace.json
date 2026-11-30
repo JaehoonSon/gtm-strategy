@@ -1,15 +1,7 @@
 {
-  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "gtm-strategy",
-  "description": "The team's go-to-market playbook as a single Claude Code plugin.",
-  "owner": {
-    "name": "JaehoonSon"
-  },
+  "owner": { "name": "JaehoonSon" },
   "plugins": [
-    {
-      "name": "gtm-strategy",
-      "source": "./",
-      "description": "The team's go-to-market playbook as skills: outreach writing, wild-card plays, multi-touch campaigns, business profiles, and capturing new lessons."
-    }
+    { "name": "gtm-strategy", "source": "./", "description": "Our go-to-market playbook." }
   ]
 }
