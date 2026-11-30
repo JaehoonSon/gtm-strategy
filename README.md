@@ -2,7 +2,6 @@
 
 ## Where to write
 
-- `skills/gtm-business/profiles/`: one file per business
 - `skills/gtm-outreach/SKILL.md`: how we write messages
 - `skills/gtm-wildcards/tactics/`: one file per play
 - `skills/gtm-campaign/SKILL.md`: how we combine them
