@@ -3,6 +3,11 @@ name: gtm-strategy
 description: Our go-to-market strategy. Use for any outreach or GTM work.
 ---
 
+## Setup
+
+- Have a browser that's logged in to LinkedIn, X, and anything else needed. If something isn't set up or logged in, request it from the user.
+- Don't post anything that can go public unless you first ask the user.
+
 ## Principles
 
 - Prefer a volume-based approach, unless the client is way too important or the thread is already interested. Then it should be carefully crafted.
