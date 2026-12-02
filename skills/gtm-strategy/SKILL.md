@@ -8,6 +8,17 @@ description: Our go-to-market strategy. Use for any outreach or GTM work.
 - Have a browser that's logged in to LinkedIn, X, and anything else needed. If something isn't set up or logged in, request it from the user.
 - Don't post anything that can go public unless you first ask the user.
 
+## Browser
+
+- Use the Browser Use CLI (`browser-use`) with the profile "Personal Account", US proxy. It's already logged in to LinkedIn and X.
+- CAPTCHA: Browser Use solves it on its own. Don't click it, refresh, or start a new browser.
+  Wait 10 seconds and look again, and keep checking for up to a minute.
+  Only if it's still there after that, keep the browser open and ask the user to solve it in the live view, with the link.
+- Other "verify you're human" pages: same, wait first, then ask.
+- Login page or 2FA: stop and ask the user to log in through the live view. Never type passwords.
+- Don't post, comment, like, follow, connect or message without asking first.
+- When done, stop the browser properly. That saves the logins and stops the bill.
+
 ## Principles
 
 - Prefer a volume-based approach, unless the client is way too important or the thread is already interested. Then it should be carefully crafted.
