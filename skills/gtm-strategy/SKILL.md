@@ -27,6 +27,7 @@ description: Our go-to-market strategy. Use for any outreach or GTM work.
 - Follow-ups are very important. So is keeping track of who's been reached out to, etc.
 - Clearly define who to reach out to. Mostly, I want to reach out to the top guys (CEOs and co-founders), unless the organization is too big.
 - Be proactive, setting up crons to scroll on X, LinkedIn, etc.
+  - Automating specific jobs is okay, as long as it's managed. What matters most is waking yourself up, seeing where the context is at, and thinking about strategy and what to do next. We don't want jobs that just repeat themselves without producing results, waiting for someone to turn them off. They should be actively managed by an agent (the main chat) that manages itself.
 
 ## Wild ones
 
